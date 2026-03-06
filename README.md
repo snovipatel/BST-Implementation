@@ -1,7 +1,7 @@
 # BST-Implementation
 This project implements a Binary Search Tree (BST) in Java using nodes and pointers.
 
-#Features:
+Features:
 
 Add elements to the tree
 
